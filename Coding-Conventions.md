@@ -1,0 +1,1 @@
+Here's a space for outlining some draft coding / naming conventions for RcppSMC.
