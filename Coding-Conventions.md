@@ -7,21 +7,21 @@ Indentation depth: 4 spaces. Braces K&R.
 
 typedef double SomeType                      //camelcase initial capitals
 
-class CamelCase {
+class CamelCase {                            //camelcase initial capitals
     Type instanceOfType;                     //camelcase initial lower case
     Type* pCamelCase;                        //Pointers camelcase with a p prefix
     
     double doSomething();                    //camelcase initial lower case
     Type getSomethingOfType const(...);      //Getters have a get prefix
     const Type& getObjectRef const(...);     //Ref suffix for definiteness 
-    void SetSomethingOfType(Type camelCase); //Setters a set
+    void SetSomethingOfType(Type camelCase); //Setters a set prefix
 }
 
 double myFunction(int number) {               //camelcase initial lower case
     if (condition) {                          //braces and indentation K&R, thus
         return 1.0;
     } else { 
-        return double(number) / 7.0;
+        return static_cast<double>(number) / 7.0;
     }
 }
 ```
