@@ -15,7 +15,7 @@ class CamelCase {                            //camelcase initial capitals
     Type getSomethingOfType const(...);      //Getters have a get prefix
     const Type& getObjectRef const(...);     //Ref suffix for definiteness 
     void setSomethingOfType(Type camelCase); //Setters a set prefix
-}
+};
 
 double myFunction(int number) {               //camelcase initial lower case
     if (condition) {                          //braces and indentation K&R, thus
