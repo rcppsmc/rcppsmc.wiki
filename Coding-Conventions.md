@@ -5,7 +5,7 @@ Indentation depth: 4 spaces. Braces K&R.
 ```C++
 #define ALL_CAPITALS
 
-typedef double Type                          //camelcase initial capitals
+typedef double Type;                         //camelcase initial capitals
 
 class CamelCase {                            //camelcase initial capitals
     Type instanceOfType;                     //camelcase initial lower case
