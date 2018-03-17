@@ -2,7 +2,7 @@ Here's a space for outlining some draft coding / naming conventions for RcppSMC.
 
 Indentation depth: 4 spaces. Braces K&R.
 
-```//Macros and pre-processor definitions
+```C++
 #define ALL_CAPITALS
 
 typedef double SomeType                      //camelcase initial capitals
@@ -25,4 +25,4 @@ double myFunction(int number) {               //camelcase initial lower case
     }
 }
 ```
-Note at present the codebase is not consistent with these conventions, which are an aspiration rather than description of the current state (see [https://github.com/rcppsmc/rcppsmc/issues/39]).
+Note at present the codebase is not consistent with these conventions, which are an aspiration rather than description of the current state (see discussion at https://github.com/rcppsmc/rcppsmc/issues/39). New code should be written according to these standards insofar as is possible; old code should be refactored to be consistent with them in the fullness of time.
