@@ -25,4 +25,4 @@ double myFunction(int number) {               //camelcase initial lower case
     }
 }
 ```
-
+Note at present the codebase is not consistent with these conventions, which are an aspiration rather than description of the current state (see [https://github.com/rcppsmc/rcppsmc/issues/39]).
